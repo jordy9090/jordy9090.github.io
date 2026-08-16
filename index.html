@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Hyunseo Oh — AI/ML engineer building LLM systems and full-stack AI applications." />
+  <title>Hyunseo Oh — AI/ML Engineer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header shell">
+    <a class="brand" href="#top">Hyunseo Oh</a>
+    <nav aria-label="Primary navigation">
+      <a href="#work">Work</a>
+      <a href="#research">Research</a>
+      <a href="#experience">Experience</a>
+      <a href="mailto:hyunseo3441@gmail.com">Email</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero shell">
+      <p class="eyebrow">AI/ML · LLM Systems · Full-Stack AI</p>
+      <h1>I build AI systems that connect research ideas to working products.</h1>
+      <p class="hero-copy">
+        Data Science undergraduate at Sookmyung Women’s University working on retrieval-augmented generation,
+        reliable LLM systems, AI agents, evaluation, and end-to-end AI applications.
+      </p>
+      <div class="hero-links">
+        <a class="button primary" href="#work">Selected work</a>
+        <a class="button" href="https://github.com/jordy9090">GitHub</a>
+        <a class="button" href="https://www.linkedin.com/in/hyun-seo-oh-a931b33b2/">LinkedIn</a>
+        <a class="button" href="mailto:hyunseo3441@gmail.com">Email</a>
+      </div>
+    </section>
+
+    <section id="work" class="section shell">
+      <div class="section-heading">
+        <p class="eyebrow">Selected work</p>
+        <h2>Research that ships. Products that think.</h2>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card featured">
+          <div class="project-topline">
+            <span>01</span>
+            <span>2026</span>
+          </div>
+          <h3>Re:mind</h3>
+          <p class="project-subtitle">Agentic AI workspace for counseling documentation</p>
+          <p>
+            A React, FastAPI, and LangGraph workflow that turns counselor notes, transcripts, and prior-session
+            context into structured drafts, evidence mappings, validation reports, and human-reviewable outputs.
+          </p>
+          <ul class="tags" aria-label="Technologies">
+            <li>LangGraph</li><li>FastAPI</li><li>React</li><li>Supabase</li><li>Pydantic</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/jordy9090/remind-counseling-note-agent">Code ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-topline">
+            <span>02</span>
+            <span>KDD 2026</span>
+          </div>
+          <h3>When Retrieval Helps</h3>
+          <p class="project-subtitle">Selective retrieval for mental-health QA</p>
+          <p>
+            First-author KDD 2026 Undergraduate Consortium work studying when external evidence improves LLM
+            responses and when retrieval introduces unnecessary quality or safety costs.
+          </p>
+          <ul class="tags" aria-label="Technologies">
+            <li>QLoRA</li><li>RAG</li><li>BM25</li><li>LLM Evaluation</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/jordy9090/selective-mental-health-rag">Code ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-topline">
+            <span>03</span>
+            <span>2025</span>
+          </div>
+          <h3>Reflector</h3>
+          <p class="project-subtitle">Retrieval-augmented conversational system</p>
+          <p>
+            A deployed conversational pipeline combining embedding retrieval, dialogue-state estimation,
+            response routing and validation, persistent session data, and a React interface.
+          </p>
+          <ul class="tags" aria-label="Technologies">
+            <li>OpenAI API</li><li>Supabase</li><li>React</li><li>Vercel</li><li>RAG</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/jordy9090/Reflector">Code ↗</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-topline">
+            <span>04</span>
+            <span>2025</span>
+          </div>
+          <h3>SAT Workflow Automation</h3>
+          <p class="project-subtitle">Chrome extension for Gemini-based practice workflows</p>
+          <p>
+            Automates multi-stage SAT practice flows, synchronizes with dynamic UI state, extracts Reading and Math
+            content, handles Shadow DOM elements, and exports structured problem and solution PDFs.
+          </p>
+          <ul class="tags" aria-label="Technologies">
+            <li>Manifest V3</li><li>JavaScript</li><li>DOM Automation</li><li>jsPDF</li>
+          </ul>
+          <div class="project-links">
+            <a href="https://github.com/jordy9090/Dabida-SAT-Test-automation">Code ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="research" class="section shell split-section">
+      <div class="section-heading sticky-heading">
+        <p class="eyebrow">Research</p>
+        <h2>Reliable LLM systems</h2>
+        <p>
+          My current interests center on information retrieval, evidence-grounded generation, LLM evaluation,
+          and selective refinement for long-context professional workflows.
+        </p>
+      </div>
+
+      <div class="timeline-list">
+        <article class="timeline-item">
+          <p class="meta">KDD ’26 Undergraduate Consortium · Accepted</p>
+          <h3>When Retrieval Helps: Selective Retrieval for Single-Turn Mental-Health QA</h3>
+          <p>
+            Selective retrieval policy, QLoRA fine-tuning, controlled RAG comparison, adversarial evaluation,
+            and quality-safety trade-off analysis.
+          </p>
+          <a href="https://github.com/jordy9090/selective-mental-health-rag">View code ↗</a>
+        </article>
+
+        <article class="timeline-item">
+          <p class="meta">First-author research project · 2026</p>
+          <h3>SFT-First Selective Risk-Aware Denoising for Mental-Health Question Answering</h3>
+          <p>
+            LoRA-based selective response refinement with aspect routing, residual-risk detection, and safety-aware
+            evaluation.
+          </p>
+          <a href="https://github.com/jordy9090/mh-denoise">View code ↗</a>
+        </article>
+
+        <article class="timeline-item">
+          <p class="meta">Current direction</p>
+          <h3>Temporal evidence retrieval from multi-session records</h3>
+          <p>
+            Studying how field relevance, sequence information, and temporal validity can guide evidence selection
+            from long professional histories under constrained context budgets.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section shell split-section">
+      <div class="section-heading sticky-heading">
+        <p class="eyebrow">Experience</p>
+        <h2>Research + engineering</h2>
+      </div>
+
+      <div class="timeline-list">
+        <article class="timeline-item">
+          <p class="meta">Jan 2026 — Present · Seoul</p>
+          <h3>Undergraduate Research Assistant</h3>
+          <p class="role-org">AI Inference Lab, Sookmyung Women’s University</p>
+          <p>
+            Building LLM experimentation pipelines across fine-tuning, retrieval, generation, automatic evaluation,
+            adversarial testing, and long-context evidence retrieval.
+          </p>
+        </article>
+
+        <article class="timeline-item">
+          <p class="meta">Aug 2025 — Feb 2026 · Pangyo</p>
+          <h3>Front-End / AI Engineering Intern</h3>
+          <p class="role-org">DABIDA · GENITEACHER</p>
+          <p>
+            Developed teacher-facing React/TypeScript workflows and AI-assisted automation for an education platform.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section shell compact-section">
+      <div>
+        <p class="eyebrow">More builds</p>
+        <h2>Experiments, agents, and web products</h2>
+      </div>
+      <div class="link-list">
+        <a href="https://github.com/jordy9090/researchpilot-crew"><span>ResearchPilot Crew</span><small>8-agent CrewAI research workflow</small></a>
+        <a href="https://github.com/jordy9090/cifar10-resnet34-classification"><span>CIFAR-10 / ResNet34</span><small>Computer vision classification</small></a>
+        <a href="https://github.com/jordy9090/shortform-videos-automation"><span>Short-form Video Automation</span><small>GPT + VEO3 + Gradio workflow</small></a>
+        <a href="https://ukha-showroom.vercel.app"><span>UKHA Showroom</span><small>Next.js + React + Tailwind + Vercel</small></a>
+      </div>
+    </section>
+
+    <section class="section shell compact-section">
+      <div>
+        <p class="eyebrow">Recognition</p>
+        <h2>Awards</h2>
+      </div>
+      <div class="award-list">
+        <p><strong>Excellence Award</strong><span>Startup Idea Competition · 2026</span></p>
+        <p><strong>1st Place</strong><span>Daewoong Foundation × Sookmyung AI Hackathon · 2025</span></p>
+        <p><strong>Excellence Award</strong><span>Industry-Academic Cooperation Project · 2025</span></p>
+      </div>
+    </section>
+
+    <section class="section shell skills-section">
+      <p class="eyebrow">Stack</p>
+      <div class="skills-grid">
+        <p><strong>Languages</strong><br />Python · TypeScript · JavaScript · SQL</p>
+        <p><strong>AI / ML</strong><br />PyTorch · Hugging Face · PEFT/LoRA/QLoRA · RAG · BM25 · Embeddings</p>
+        <p><strong>Backend / Agents</strong><br />FastAPI · LangGraph · CrewAI · Pydantic · Supabase · PostgreSQL</p>
+        <p><strong>Frontend / Platform</strong><br />React · Next.js · Vite · Vercel · Git</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer shell">
+    <p>Hyunseo Oh · Seoul, South Korea</p>
+    <div>
+      <a href="mailto:hyunseo3441@gmail.com">Email</a>
+      <a href="https://github.com/jordy9090">GitHub</a>
+      <a href="https://www.linkedin.com/in/hyun-seo-oh-a931b33b2/">LinkedIn</a>
+    </div>
+  </footer>
+</body>
+</html>
