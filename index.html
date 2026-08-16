@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Hyunseo Oh — AI/ML engineer building LLM systems and full-stack AI applications." />
+  <meta name="description" content="Hyunseo Oh — AI/ML engineer building LLM systems, research prototypes, and full-stack AI products." />
   <title>Hyunseo Oh — AI/ML Engineer</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -14,219 +14,240 @@
       <a href="#work">Work</a>
       <a href="#research">Research</a>
       <a href="#experience">Experience</a>
-      <a href="mailto:hyunseo3441@gmail.com">Email</a>
+      <a href="https://github.com/jordy9090">GitHub</a>
     </nav>
   </header>
 
   <main id="top">
     <section class="hero shell">
-      <p class="eyebrow">AI/ML · LLM Systems · Full-Stack AI</p>
-      <h1>I build AI systems that connect research ideas to working products.</h1>
-      <p class="hero-copy">
-        Data Science undergraduate at Sookmyung Women’s University working on retrieval-augmented generation,
-        reliable LLM systems, AI agents, evaluation, and end-to-end AI applications.
-      </p>
-      <div class="hero-links">
-        <a class="button primary" href="#work">Selected work</a>
-        <a class="button" href="https://github.com/jordy9090">GitHub</a>
-        <a class="button" href="https://www.linkedin.com/in/hyun-seo-oh-a931b33b2/">LinkedIn</a>
-        <a class="button" href="mailto:hyunseo3441@gmail.com">Email</a>
+      <div class="hero-copy-block">
+        <p class="eyebrow">AI/ML · LLM Systems · Applied AI</p>
+        <h1>Hyunseo Oh</h1>
+        <p class="hero-title">I build LLM systems and ship them as working products.</p>
+        <p class="hero-copy">
+          Data Science undergraduate at Sookmyung Women’s University working across retrieval,
+          model adaptation, evaluation, AI agents, and full-stack product engineering.
+        </p>
+        <div class="hero-links">
+          <a class="button primary" href="#work">View selected work</a>
+          <a class="button" href="https://github.com/jordy9090">GitHub</a>
+          <a class="button" href="https://www.linkedin.com/in/hyun-seo-oh-a931b33b2/">LinkedIn</a>
+          <a class="button" href="mailto:hyunseo3441@gmail.com">Email</a>
+        </div>
       </div>
+
+      <aside class="proof-card" aria-label="Highlights">
+        <p class="proof-label">Quick proof</p>
+        <div class="proof-item">
+          <strong>KDD 2026</strong>
+          <span>Undergraduate Consortium · First author · Accepted</span>
+        </div>
+        <div class="proof-item">
+          <strong>Re:mind</strong>
+          <span>Founder / Team Lead · Agentic AI documentation workspace</span>
+        </div>
+        <div class="proof-item">
+          <strong>DABIDA</strong>
+          <span>Front-End / AI Engineering Intern · Pangyo</span>
+        </div>
+        <div class="proof-item">
+          <strong>1st Place</strong>
+          <span>Daewoong Foundation × Sookmyung AI Hackathon</span>
+        </div>
+      </aside>
     </section>
 
     <section id="work" class="section shell">
-      <div class="section-heading">
+      <div class="section-intro">
         <p class="eyebrow">Selected work</p>
-        <h2>Research that ships. Products that think.</h2>
+        <h2>Three things worth opening.</h2>
+        <p>Product UI, research decisions, and implementation details live here. The GitHub repos carry the full technical proof.</p>
       </div>
 
-      <div class="project-grid">
-        <article class="project-card featured">
-          <div class="project-topline">
-            <span>01</span>
-            <span>2026</span>
+      <article class="case-study">
+        <div class="case-visual visual-remind" aria-label="Re:mind product preview">
+          <div class="browser-bar"><span></span><span></span><span></span><small>Re:mind · counselor workspace</small></div>
+          <div class="mock-app">
+            <div class="mock-sidebar">
+              <div class="mock-logo">Re:mind</div>
+              <div class="mock-nav active">Session draft</div>
+              <div class="mock-nav">Evidence</div>
+              <div class="mock-nav">Validation</div>
+              <div class="mock-nav">Export</div>
+            </div>
+            <div class="mock-main">
+              <div class="mock-kicker">SESSION DOCUMENTATION</div>
+              <div class="mock-heading">Structured note draft</div>
+              <div class="mock-note-row"><b>Session summary</b><span class="status good">Grounded</span></div>
+              <div class="mock-lines"><i></i><i></i><i class="short"></i></div>
+              <div class="mock-note-row"><b>Goal assessment</b><span class="status review">Review</span></div>
+              <div class="mock-lines"><i></i><i class="short"></i></div>
+              <div class="mock-evidence">3 supporting evidence spans · counselor review required</div>
+            </div>
           </div>
+        </div>
+
+        <div class="case-copy">
+          <div class="case-meta"><span>01 · Product</span><span>2026</span></div>
           <h3>Re:mind</h3>
-          <p class="project-subtitle">Agentic AI workspace for counseling documentation</p>
+          <p class="case-subtitle">Agentic AI workspace for counseling documentation</p>
           <p>
-            A React, FastAPI, and LangGraph workflow that turns counselor notes, transcripts, and prior-session
-            context into structured drafts, evidence mappings, validation reports, and human-reviewable outputs.
+            Built the end-to-end workflow from counselor notes and transcripts to structured drafts,
+            evidence mapping, validation, human review, and document export.
           </p>
-          <ul class="tags" aria-label="Technologies">
-            <li>LangGraph</li><li>FastAPI</li><li>React</li><li>Supabase</li><li>Pydantic</li>
-          </ul>
+          <ul class="tags"><li>LangGraph</li><li>FastAPI</li><li>React</li><li>Supabase</li><li>Pydantic</li></ul>
           <div class="project-links">
-            <a href="https://github.com/jordy9090/remind-counseling-note-agent">Code ↗</a>
+            <a class="strong-link" href="https://remind.ai.kr">Live demo ↗</a>
+            <a href="https://github.com/jordy9090/remind-counseling-note-agent">GitHub ↗</a>
           </div>
-        </article>
+        </div>
+      </article>
 
-        <article class="project-card">
-          <div class="project-topline">
-            <span>02</span>
-            <span>KDD 2026</span>
+      <article class="case-study reverse">
+        <div class="case-visual visual-kdd" aria-label="KDD research preview">
+          <div class="research-board">
+            <div class="research-head">
+              <span>KDD 2026 · Undergraduate Consortium</span>
+              <strong>When Retrieval Helps</strong>
+            </div>
+            <div class="policy-row">
+              <div><small>BASELINE</small><b>Closed-book</b><span>No external evidence</span></div>
+              <div><small>BASELINE</small><b>Always RAG</b><span>Retrieve every query</span></div>
+              <div class="selected"><small>PROPOSED</small><b>Selective RAG</b><span>Retrieve only when useful</span></div>
+            </div>
+            <div class="decision-flow">
+              <span>Query</span><em>→</em><span>Draft</span><em>→</em><span>Utility / safety gate</span><em>→</em><span>Retrieve?</span>
+            </div>
+            <div class="research-footer"><span>QLoRA</span><span>BM25</span><span>CounselBench</span><span>Adversarial evaluation</span></div>
           </div>
+        </div>
+
+        <div class="case-copy">
+          <div class="case-meta"><span>02 · Research</span><span>KDD 2026</span></div>
           <h3>When Retrieval Helps</h3>
-          <p class="project-subtitle">Selective retrieval for mental-health QA</p>
+          <p class="case-subtitle">Selective retrieval for mental-health QA</p>
           <p>
-            First-author KDD 2026 Undergraduate Consortium work studying when external evidence improves LLM
-            responses and when retrieval introduces unnecessary quality or safety costs.
+            First-author work studying when external evidence improves LLM responses and when retrieval
+            introduces avoidable quality or safety costs.
           </p>
-          <ul class="tags" aria-label="Technologies">
-            <li>QLoRA</li><li>RAG</li><li>BM25</li><li>LLM Evaluation</li>
-          </ul>
+          <ul class="tags"><li>QLoRA</li><li>RAG</li><li>BM25</li><li>LLM Evaluation</li></ul>
           <div class="project-links">
-            <a href="https://github.com/jordy9090/selective-mental-health-rag">Code ↗</a>
+            <a class="strong-link" href="https://github.com/jordy9090/selective-mental-health-rag">Code & experiments ↗</a>
           </div>
-        </article>
+        </div>
+      </article>
 
-        <article class="project-card">
-          <div class="project-topline">
-            <span>03</span>
-            <span>2025</span>
+      <article class="case-study">
+        <div class="case-visual visual-reflector" aria-label="Reflector product preview">
+          <div class="chat-window">
+            <div class="chat-head"><strong>Reflector</strong><span>RAG conversation pipeline</span></div>
+            <div class="chat-body">
+              <div class="bubble user">I keep going in circles when I think about this.</div>
+              <div class="pipeline-chip">State: rumination · retrieval triggered</div>
+              <div class="bubble assistant">It sounds like the thought keeps pulling you back into the same loop. What usually happens right before it starts?</div>
+              <div class="retrieval-panel"><b>Retrieved context</b><span>Dialogue state · intervention knowledge · allowed theory</span></div>
+            </div>
           </div>
+        </div>
+
+        <div class="case-copy">
+          <div class="case-meta"><span>03 · Product</span><span>2025</span></div>
           <h3>Reflector</h3>
-          <p class="project-subtitle">Retrieval-augmented conversational system</p>
+          <p class="case-subtitle">Retrieval-augmented conversational system</p>
           <p>
-            A deployed conversational pipeline combining embedding retrieval, dialogue-state estimation,
-            response routing and validation, persistent session data, and a React interface.
+            Built a deployed pipeline combining dialogue-state estimation, embedding retrieval,
+            response routing, validation, persistent session data, and a React interface.
           </p>
-          <ul class="tags" aria-label="Technologies">
-            <li>OpenAI API</li><li>Supabase</li><li>React</li><li>Vercel</li><li>RAG</li>
-          </ul>
+          <ul class="tags"><li>OpenAI API</li><li>RAG</li><li>Supabase</li><li>React</li><li>Vercel</li></ul>
           <div class="project-links">
-            <a href="https://github.com/jordy9090/Reflector">Code ↗</a>
+            <a class="strong-link" href="https://github.com/jordy9090/Reflector">GitHub ↗</a>
           </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-topline">
-            <span>04</span>
-            <span>2025</span>
-          </div>
-          <h3>SAT Workflow Automation</h3>
-          <p class="project-subtitle">Chrome extension for Gemini-based practice workflows</p>
-          <p>
-            Automates multi-stage SAT practice flows, synchronizes with dynamic UI state, extracts Reading and Math
-            content, handles Shadow DOM elements, and exports structured problem and solution PDFs.
-          </p>
-          <ul class="tags" aria-label="Technologies">
-            <li>Manifest V3</li><li>JavaScript</li><li>DOM Automation</li><li>jsPDF</li>
-          </ul>
-          <div class="project-links">
-            <a href="https://github.com/jordy9090/Dabida-SAT-Test-automation">Code ↗</a>
-          </div>
-        </article>
-      </div>
+        </div>
+      </article>
     </section>
 
-    <section id="research" class="section shell split-section">
-      <div class="section-heading sticky-heading">
+    <section id="research" class="section shell compact-proof-section">
+      <div class="compact-title">
         <p class="eyebrow">Research</p>
         <h2>Reliable LLM systems</h2>
-        <p>
-          My current interests center on information retrieval, evidence-grounded generation, LLM evaluation,
-          and selective refinement for long-context professional workflows.
-        </p>
       </div>
-
-      <div class="timeline-list">
-        <article class="timeline-item">
-          <p class="meta">KDD ’26 Undergraduate Consortium · Accepted</p>
-          <h3>When Retrieval Helps: Selective Retrieval for Single-Turn Mental-Health QA</h3>
-          <p>
-            Selective retrieval policy, QLoRA fine-tuning, controlled RAG comparison, adversarial evaluation,
-            and quality-safety trade-off analysis.
-          </p>
-          <a href="https://github.com/jordy9090/selective-mental-health-rag">View code ↗</a>
-        </article>
-
-        <article class="timeline-item">
-          <p class="meta">First-author research project · 2026</p>
-          <h3>SFT-First Selective Risk-Aware Denoising for Mental-Health Question Answering</h3>
-          <p>
-            LoRA-based selective response refinement with aspect routing, residual-risk detection, and safety-aware
-            evaluation.
-          </p>
-          <a href="https://github.com/jordy9090/mh-denoise">View code ↗</a>
-        </article>
-
-        <article class="timeline-item">
-          <p class="meta">Current direction</p>
-          <h3>Temporal evidence retrieval from multi-session records</h3>
-          <p>
-            Studying how field relevance, sequence information, and temporal validity can guide evidence selection
-            from long professional histories under constrained context budgets.
-          </p>
-        </article>
+      <div class="proof-list">
+        <a href="https://github.com/jordy9090/selective-mental-health-rag">
+          <span class="proof-date">KDD ’26 · Accepted</span>
+          <strong>When Retrieval Helps</strong>
+          <small>Selective RAG · QLoRA · controlled retrieval evaluation</small>
+          <em>↗</em>
+        </a>
+        <a href="https://github.com/jordy9090/mh-denoise">
+          <span class="proof-date">2026 · First-author project</span>
+          <strong>Selective Risk-Aware Denoising</strong>
+          <small>LoRA refinement · residual-risk detection · safety evaluation</small>
+          <em>↗</em>
+        </a>
+        <div class="proof-row">
+          <span class="proof-date">Current direction</span>
+          <strong>Temporal evidence retrieval</strong>
+          <small>Multi-session records · field relevance · sequence and temporal validity</small>
+        </div>
       </div>
     </section>
 
-    <section id="experience" class="section shell split-section">
-      <div class="section-heading sticky-heading">
+    <section id="experience" class="section shell compact-proof-section">
+      <div class="compact-title">
         <p class="eyebrow">Experience</p>
         <h2>Research + engineering</h2>
       </div>
-
-      <div class="timeline-list">
-        <article class="timeline-item">
-          <p class="meta">Jan 2026 — Present · Seoul</p>
+      <div class="experience-grid">
+        <article>
+          <span class="proof-date">Jan 2026 — Present · Seoul</span>
           <h3>Undergraduate Research Assistant</h3>
-          <p class="role-org">AI Inference Lab, Sookmyung Women’s University</p>
-          <p>
-            Building LLM experimentation pipelines across fine-tuning, retrieval, generation, automatic evaluation,
-            adversarial testing, and long-context evidence retrieval.
-          </p>
+          <b>AI Inference Lab · Sookmyung Women’s University</b>
+          <p>LLM fine-tuning, retrieval, evaluation, adversarial testing, and long-context evidence retrieval.</p>
         </article>
-
-        <article class="timeline-item">
-          <p class="meta">Aug 2025 — Feb 2026 · Pangyo</p>
+        <article>
+          <span class="proof-date">Aug 2025 — Feb 2026 · Pangyo</span>
           <h3>Front-End / AI Engineering Intern</h3>
-          <p class="role-org">DABIDA · GENITEACHER</p>
-          <p>
-            Developed teacher-facing React/TypeScript workflows and AI-assisted automation for an education platform.
-          </p>
+          <b>DABIDA · GENITEACHER</b>
+          <p>Teacher-facing React/TypeScript workflows and AI-assisted education automation.</p>
         </article>
       </div>
     </section>
 
-    <section class="section shell compact-section">
-      <div>
+    <section class="section shell other-section">
+      <div class="compact-title">
         <p class="eyebrow">More builds</p>
-        <h2>Experiments, agents, and web products</h2>
+        <h2>Smaller experiments</h2>
       </div>
-      <div class="link-list">
-        <a href="https://github.com/jordy9090/researchpilot-crew"><span>ResearchPilot Crew</span><small>8-agent CrewAI research workflow</small></a>
-        <a href="https://github.com/jordy9090/cifar10-resnet34-classification"><span>CIFAR-10 / ResNet34</span><small>Computer vision classification</small></a>
-        <a href="https://github.com/jordy9090/shortform-videos-automation"><span>Short-form Video Automation</span><small>GPT + VEO3 + Gradio workflow</small></a>
-        <a href="https://ukha-showroom.vercel.app"><span>UKHA Showroom</span><small>Next.js + React + Tailwind + Vercel</small></a>
+      <div class="mini-projects">
+        <a href="https://github.com/jordy9090/Dabida-SAT-Test-automation"><strong>SAT Workflow Automation</strong><span>Chrome Extension · Gemini UI automation · PDF export</span><em>↗</em></a>
+        <a href="https://github.com/jordy9090/researchpilot-crew"><strong>ResearchPilot Crew</strong><span>8-agent CrewAI research workflow</span><em>↗</em></a>
+        <a href="https://github.com/pokssakk/Detect_AI_Generated_Text"><strong>AI-Generated Text Detection</strong><span>BERT · augmentation · ensemble · ROC-AUC 0.889</span><em>↗</em></a>
+        <a href="https://ukha-showroom.vercel.app"><strong>UKHA Showroom</strong><span>Next.js · React · Tailwind · Vercel</span><em>↗</em></a>
       </div>
     </section>
 
-    <section class="section shell compact-section">
+    <section class="section shell bottom-grid">
       <div>
         <p class="eyebrow">Recognition</p>
-        <h2>Awards</h2>
+        <div class="award-list">
+          <p><strong>Excellence Award</strong><span>Startup Idea Competition · 2026</span></p>
+          <p><strong>1st Place</strong><span>Daewoong Foundation × Sookmyung AI Hackathon · 2025</span></p>
+          <p><strong>Excellence Award</strong><span>Industry-Academic Cooperation Project · 2025</span></p>
+        </div>
       </div>
-      <div class="award-list">
-        <p><strong>Excellence Award</strong><span>Startup Idea Competition · 2026</span></p>
-        <p><strong>1st Place</strong><span>Daewoong Foundation × Sookmyung AI Hackathon · 2025</span></p>
-        <p><strong>Excellence Award</strong><span>Industry-Academic Cooperation Project · 2025</span></p>
-      </div>
-    </section>
-
-    <section class="section shell skills-section">
-      <p class="eyebrow">Stack</p>
-      <div class="skills-grid">
-        <p><strong>Languages</strong><br />Python · TypeScript · JavaScript · SQL</p>
-        <p><strong>AI / ML</strong><br />PyTorch · Hugging Face · PEFT/LoRA/QLoRA · RAG · BM25 · Embeddings</p>
-        <p><strong>Backend / Agents</strong><br />FastAPI · LangGraph · CrewAI · Pydantic · Supabase · PostgreSQL</p>
-        <p><strong>Frontend / Platform</strong><br />React · Next.js · Vite · Vercel · Git</p>
+      <div>
+        <p class="eyebrow">Stack</p>
+        <div class="stack-lines">
+          <p><b>AI / ML</b><span>PyTorch · Hugging Face · PEFT/LoRA/QLoRA · RAG · BM25</span></p>
+          <p><b>Backend / Agents</b><span>FastAPI · LangGraph · CrewAI · Pydantic · Supabase · PostgreSQL</span></p>
+          <p><b>Frontend</b><span>React · TypeScript · Next.js · Vite · Vercel</span></p>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="footer shell">
-    <p>Hyunseo Oh · Seoul, South Korea</p>
+    <p><strong>Hyunseo Oh</strong> · Seoul, South Korea</p>
     <div>
       <a href="mailto:hyunseo3441@gmail.com">Email</a>
       <a href="https://github.com/jordy9090">GitHub</a>
