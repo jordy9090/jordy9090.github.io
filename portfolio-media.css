@@ -9,21 +9,20 @@
 .media-frame img { display: block; width: 100%; height: 100%; max-width: 100%; object-fit: contain; }
 
 /* Tier 1: Re:mind */
-.gallery-remind { grid-template-columns: minmax(0, 1.38fr) minmax(300px, 1fr); grid-template-rows: repeat(2, 440px); gap: 14px; }
-.gallery-remind .remind-primary { grid-row: 1 / -1; }
-.gallery-remind .remind-primary img { object-position: center top; }
-.gallery-remind .remind-landing img, .gallery-remind .remind-report img { object-fit: contain; }
+.gallery-remind { grid-template-columns: 1fr 1fr; grid-template-rows: 470px 300px; gap: 14px; }
+.gallery-remind .remind-primary { grid-column: 1 / -1; }
+.gallery-remind .remind-primary img, .gallery-remind .remind-form img, .gallery-remind .remind-report img { object-fit: contain; }
 
 /* Tier 2: Reflector */
-.reflector-gallery { grid-template-columns: 1fr 1fr; grid-template-rows: 470px 320px; gap: 14px; }
+.reflector-gallery { grid-template-columns: 1fr 1fr; grid-template-rows: 420px 285px; gap: 14px; }
 .reflector-gallery .reflector-chat { grid-column: 1 / -1; }
 .reflector-gallery img { object-fit: contain; }
 
 /* Tier 3: compact product cards */
-.dabida-gallery { grid-template-columns: minmax(0, 2.75fr) minmax(0, 1fr); }
-.dabida-gallery .media-frame { height: 290px; }
+.dabida-gallery { grid-template-columns: minmax(0, 7fr) minmax(0, 3fr); }
+.dabida-gallery .media-frame { height: 270px; }
 .dabida-gallery .media-frame:first-child img { object-fit: cover; object-position: center 8%; transform: scale(1.045); }
-.dabida-gallery .media-frame:last-child img { object-fit: cover; object-position: center; transform: scale(1.08); }
+.dabida-gallery .media-frame:last-child img { object-fit: contain; object-position: center; transform: none; }
 
 .ukha-gallery { grid-template-columns: 1fr 1fr; grid-template-rows: 142px 142px; gap: 10px; }
 .ukha-gallery .ukha-wide { grid-column: 1 / -1; }
@@ -50,8 +49,8 @@
 @media (max-width: 1024px) {
   .hero { grid-template-columns: minmax(0, 1fr) 290px; gap: 34px; }
   .hero-photo { width: 290px; }
-  .gallery-remind { grid-template-columns: minmax(0, 1.3fr) minmax(250px, 1fr); grid-template-rows: repeat(2, 360px); }
-  .reflector-gallery { grid-template-rows: 390px 270px; }
+  .gallery-remind { grid-template-columns: 1fr 1fr; grid-template-rows: 400px 270px; }
+  .reflector-gallery { grid-template-rows: 355px 245px; }
   .recognition-gallery figure { height: 300px; }
   .bottom-grid { grid-template-columns: minmax(0, 1.45fr) minmax(240px, .55fr); gap: 32px; }
 }
@@ -60,8 +59,8 @@
   .shell { width: min(100% - 32px, 1180px); }
   .hero { grid-template-columns: minmax(0, 1fr) 230px; gap: 30px; padding: 70px 0; }
   .hero-photo { width: 230px; }
-  .gallery-remind { grid-template-columns: minmax(0, 1.15fr) minmax(220px, 1fr); grid-template-rows: repeat(2, 300px); }
-  .reflector-gallery { grid-template-rows: 330px 230px; }
+  .gallery-remind { grid-template-columns: 1fr 1fr; grid-template-rows: 350px 240px; }
+  .reflector-gallery { grid-template-rows: 310px 215px; }
   .bottom-grid { grid-template-columns: 1fr; }
   .recognition-gallery figure { height: 360px; }
 }
@@ -71,8 +70,7 @@
   .hero-photo { justify-self: start; width: min(100%, 300px); border-radius: 100px 100px 14px 14px; }
   .gallery-remind, .reflector-gallery, .ukha-gallery { grid-template-columns: 1fr; grid-template-rows: none; }
   .gallery-remind .remind-primary, .reflector-gallery .reflector-chat, .ukha-gallery .ukha-wide { grid-column: auto; grid-row: auto; }
-  .gallery-remind .remind-primary { aspect-ratio: 3 / 4; }
-  .gallery-remind .remind-landing, .gallery-remind .remind-report, .reflector-gallery .media-frame, .ukha-gallery .media-frame { aspect-ratio: 16 / 10; }
+  .gallery-remind .remind-primary, .gallery-remind .remind-form, .gallery-remind .remind-report, .reflector-gallery .media-frame, .ukha-gallery .media-frame { aspect-ratio: 16 / 10; }
   .reflector-gallery .reflector-chat { aspect-ratio: 4 / 3; }
   .dabida-gallery { grid-template-columns: minmax(0, 2.7fr) minmax(90px, 1fr); }
   .dabida-gallery .media-frame { height: 220px; }
