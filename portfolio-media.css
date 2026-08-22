@@ -53,6 +53,13 @@
 .gallery-remind .remind-landing { grid-column: span 2; }
 .gallery-remind .portrait-ui { grid-row: span 2; }
 
+.reflector-gallery {
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: 430px 220px;
+}
+
+.reflector-gallery .reflector-chat { grid-column: 1 / -1; }
+
 .dabida-gallery { grid-template-columns: 1.3fr .7fr; }
 .dabida-gallery .media-frame { height: 270px; }
 
@@ -97,6 +104,14 @@
   }
 
   .gallery-remind { grid-template-rows: repeat(2, 180px); }
+
+  .reflector-gallery {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 340px 190px 190px;
+  }
+
+  .reflector-gallery .reflector-chat { grid-column: 1 / -1; }
+  .reflector-gallery .media-frame:last-child { grid-column: 1 / -1; }
 }
 
 @media (max-width: 620px) {
@@ -123,6 +138,16 @@
   .gallery-remind .media-frame,
   .ukha-gallery .media-frame { aspect-ratio: 16 / 10; }
   .gallery-remind .portrait-ui { aspect-ratio: 3 / 4; }
+
+  .reflector-gallery {
+    grid-template-columns: 1fr;
+    grid-template-rows: none;
+  }
+
+  .reflector-gallery .reflector-chat,
+  .reflector-gallery .media-frame:last-child { grid-column: auto; }
+
+  .reflector-gallery .media-frame { aspect-ratio: 16 / 10; }
 
   .ukha-gallery {
     grid-template-columns: 1fr;
